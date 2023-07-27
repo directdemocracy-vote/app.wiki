@@ -10,8 +10,7 @@ Chemin de la planche 3, Boussens
 **Window 10 - Firefox**
 
 # Joe Biden
-<img src="https://github.com/directdemocracy-vote/app/assets/74714212/5645b963-18f7-4c3a-9ba7-fa8bfa996b0c" width="200">
-![joe-biden](https://github.com/directdemocracy-vote/app/assets/74714212/5645b963-18f7-4c3a-9ba7-fa8bfa996b0c)
+<img src="https://github.com/directdemocracy-vote/app/assets/74714212/5645b963-18f7-4c3a-9ba7-fa8bfa996b0c" width="220">
 
 Route de Mex 16, Sullens
 
