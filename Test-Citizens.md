@@ -10,42 +10,42 @@ Chemin de la planche 3, Boussens
 **Window 10 - Firefox**
 
 # Joe Biden
-<img src="https://raw.githubusercontent.com/directdemocracy-vote/www/master/pictures/joe-biden.jpg" height="300">
+![joe-biden](https://github.com/directdemocracy-vote/app/assets/74714212/5645b963-18f7-4c3a-9ba7-fa8bfa996b0c)
 
 Route de Mex 16, Sullens
 
 **Windows 10 - Edge**
 
 # 习近平 (Xi Jinping) 
-<img src="https://raw.githubusercontent.com/directdemocracy-vote/www/master/pictures/xi-jinping.jpg" height="300">
+![xi-jinping](https://github.com/directdemocracy-vote/app/assets/74714212/eec2280b-cfeb-450b-a7d3-ee96530b924b)
 
 Grand-rue 12, Bottens
 
 **Windows 10 - Chrome**
 
 # Emmanuel macron
-<img src="https://raw.githubusercontent.com/directdemocracy-vote/www/master/pictures/emmanuel-macron.jpg" height="300">
+![emmanuel-macron](https://github.com/directdemocracy-vote/app/assets/74714212/5bbd36da-4578-432a-bccc-15803633cc06)
 
 Rue du Levant 2, L'Isle
 
 **Windows 10 - Opera**
 
 # Jair Bolsonaro
-<img src="https://raw.githubusercontent.com/directdemocracy-vote/www/master/pictures/jair-bolsonaro.jpg" height="300">
+![jair-bolsonaro](https://github.com/directdemocracy-vote/app/assets/74714212/add93611-fdb7-4091-95fa-1844c2083e27)
 
 Rue du four, Pompaples
 
 **Android - Firefox**
 
 # Boris Johnson
-<img src="https://raw.githubusercontent.com/directdemocracy-vote/www/master/pictures/boris-johnson.jpg" height="300">
+![boris-johnson](https://github.com/directdemocracy-vote/app/assets/74714212/4d9fd69a-c4b3-487b-ab60-cbfe7148e87f)
 
 Avenue du Grammont 22, Lausanne
 
 **Android - Chrome**
 
 # Ignazio Cassis
-<img src="https://raw.githubusercontent.com/directdemocracy-vote/www/master/pictures/ignazio-cassis.jpg" height="300">
+![ignazio-cassis](https://github.com/directdemocracy-vote/app/assets/74714212/18c599e8-5abf-4aa0-9f28-ba7bac737eb3)
 
 Avenue Louis-Ruchonet 5, Lausanne
 
