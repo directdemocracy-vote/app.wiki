@@ -50,3 +50,7 @@ Avenue du Grammont 22, Lausanne
 Avenue Louis-Ruchonet 5, Lausanne
 
 **Android - Opera**
+
+# Зеленський Володимир Олександрович (Volodymyr Zelensky)
+![volodymyr-zelensky](https://github.com/directdemocracy-vote/app/assets/74714212/630522d0-bd58-4162-9c34-38cc1dff3b0e)
+
