@@ -2,7 +2,7 @@ Welcome to the app wiki!
 
 This page contains information about a few citizens for testing purposes only.
 
-# Владимир Путин (Vladimir Putin)
+# Путин Владимир Владимирович (Vladimir Putin)
 ![vladimir-putin](https://github.com/directdemocracy-vote/app/assets/74714212/1fdfca12-8580-43b9-a99f-b4dd2c559584)
 
 Chemin de la planche 3, Boussens
