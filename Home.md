@@ -5,6 +5,7 @@
 1. Install [Android Studio](https://developer.android.com/studio)
 2. Install [NodeJS](https://nodejs.org)
 3. Install [NVM](https://github.com/coreybutler/nvm-windows/releases)
+4. Install [Gradle](https://gradle.org/install/)
 
 From a PowerShell console:
 ```
