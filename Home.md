@@ -20,6 +20,7 @@ Create the app:
 cordova create directdemocracy.app vote.directdemocracy.app DirectDemocracy
 cd directdemocracy.app
 cordova platform add android
+cordova platform add browser
 cordova platform ls
 cordova requirements
 ```
