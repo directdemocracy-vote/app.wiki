@@ -5,6 +5,7 @@
 1. Install [Android Studio](https://developer.android.com/studio)
 2. Install [NodeJS](https://nodejs.org)
 3. Install [Gradle](https://gradle.org/install/)
+
 Run Android Studio / Tools / SDK Manager / SDK Tools / Shown Package Details and install version 33.0.2
 
 From a PowerShell console install cordova:
