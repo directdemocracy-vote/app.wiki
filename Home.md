@@ -8,14 +8,28 @@
 
 Run Android Studio / Tools / SDK Manager / SDK Tools / Shown Package Details and install version 33.0.2
 
-From a PowerShell console:
+From a PowerShell console install cordova:
 ```
-npm install framework7-cli -g
 npm install cordova -g
-mkdir directdemocracy.app
-cd directdemocracy.app
-framework7 create --ui
-npm install
-npm start
-npm run build-cordova
 ```
+
+Create the app:
+```
+cordova create directdemocracy.app vote.directdemocracy.app DirectDemocracy
+cd directdemocracy.app
+cordova platform add android
+cordova platform ls
+cordova requirements
+```
+
+Compile the app:
+```
+cordova build
+```
+
+Run the app:
+```
+cordova run android
+```
+
+Use [Chrome Remote Debugger](https://developer.chrome.com/docs/devtools/remote-debugging/) with the emulator to display the Javascript console messages.
