@@ -12,7 +12,7 @@ From a PowerShell console install cordova:
 npm install cordova -g
 ```
 
-Install the [cordova Android platform](https://cordova.apache.org/docs/en/12.x/guide/platforms/android/index.html)
+Install the [cordova Android platform](https://cordova.apache.org/docs/en/12.x/guide/platforms/android/index.html).
 
 Create the app:
 ```
