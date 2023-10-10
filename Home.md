@@ -36,3 +36,8 @@ cordova run android
 ```
 
 Use [Chrome Remote Debugger](https://developer.chrome.com/docs/devtools/remote-debugging/) with the emulator to display the Javascript console messages.
+
+To compile for release, use the following syntax (note the double quotes which are needed on Windows PowerShell):
+```powershell
+cordova build android --release "--" --packageType=apk
+```
