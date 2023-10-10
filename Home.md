@@ -4,7 +4,7 @@
 
 1. Install [Android Studio](https://developer.android.com/studio)
 2. Install [NodeJS](https://nodejs.org)
-3. Install [Gradle](https://gradle.org/install/)
+3. Install [Gradle](https://gradle.org/install/): check the [compatibility matrix](https://docs.gradle.org/current/userguide/compatibility.html) to see which version of java sdk to install.
 
 Run Android Studio / Tools / SDK Manager / SDK Tools / Shown Package Details and install version 33.0.2
 
