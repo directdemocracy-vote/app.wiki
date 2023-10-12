@@ -65,9 +65,9 @@ cordova build android --release "--" --keystore=..\android_keystore\release.jks 
 
 ## How to build the app from this GitHub repository
 
-Assuming your Windows username is `Olivier`.
-Assuming you checked out this GitHub repository in `C:\msys64\home\Olivier\directdemocracy\app\`.
-Assuming you create a default cordova project in `C:\Users\Olivier\DirectDemocracy`.
+- Assuming your Windows username is `Olivier`.
+- Assuming you checked out this GitHub repository in `C:\msys64\home\Olivier\directdemocracy\app\`.
+- Assuming you create a default cordova project in `C:\Users\Olivier\DirectDemocracy`.
 
 Delete the www folder of your cordova projet:
 ```
