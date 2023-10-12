@@ -62,3 +62,8 @@ To compile for release, you need to create a [keystore](https://developer.androi
 ```powershell
 cordova build android --release "--" --keystore=..\android_keystore\release.jks --storePassword=******** --password=******** --alias=release --packageType=apk
 ```
+
+In Powershell with administrator rights, create a soft link from the cordova www folder to the httpdocs/app folder.
+```
+New-Item -Path C:\Users\Olivier\DirectDemocracy\www -ItemType SymbolicLink -Value C:\msys64\home\Olivier\directdemocracy\app\httpdocs\app
+```
