@@ -69,13 +69,15 @@ cordova build android --release "--" --keystore=..\android_keystore\release.jks 
 - Assuming you checked out this GitHub repository in `C:\msys64\home\Olivier\directdemocracy\app\`.
 - Assuming you create a default cordova project in `C:\Users\Olivier\DirectDemocracy`.
 
-Delete the www folder of your cordova projet:
+In PowerShell, delete the www folder of your cordova projet:
 ```
 cd C:\Users\Olivier\DirectDemocracy
 rm www
+rm config.xml
 ```
 
-In Powershell with administrator rights, create a soft link from the cordova www folder to the httpdocs/app folder.
+In PowerShell with administrator rights, create soft links from the cordova www folder to the app folder:
 ```
 New-Item -Path C:\Users\Olivier\DirectDemocracy\www -ItemType SymbolicLink -Value C:\msys64\home\Olivier\directdemocracy\app\httpdocs\app
+New-Item -Path C:\Users\Olivier\DirectDemocracy\config.xml -ItemType SymbolicLink -Value C:\msys64\home\Olivier\directdemocracy\app\cordova\config.xml
 ```
