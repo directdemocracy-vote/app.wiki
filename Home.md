@@ -63,6 +63,18 @@ To compile for release, you need to create a [keystore](https://developer.androi
 cordova build android --release "--" --keystore=..\android_keystore\release.jks --storePassword=******** --password=******** --alias=release --packageType=apk
 ```
 
+## How to build the app from this GitHub repository
+
+Assuming your Windows username is `Olivier`.
+Assuming you checked out this GitHub repository in `C:\msys64\home\Olivier\directdemocracy\app\`.
+Assuming you create a default cordova project in `C:\Users\Olivier\DirectDemocracy`.
+
+Delete the www folder of your cordova projet:
+```
+cd C:\Users\Olivier\DirectDemocracy
+rm www
+```
+
 In Powershell with administrator rights, create a soft link from the cordova www folder to the httpdocs/app folder.
 ```
 New-Item -Path C:\Users\Olivier\DirectDemocracy\www -ItemType SymbolicLink -Value C:\msys64\home\Olivier\directdemocracy\app\httpdocs\app
