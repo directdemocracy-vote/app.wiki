@@ -74,10 +74,12 @@ In PowerShell, delete the www folder of your cordova projet:
 cd C:\Users\Olivier\DirectDemocracy
 rm www
 rm config.xml
+mkdir resources
 ```
 
 In PowerShell with administrator rights, create soft links from the cordova www folder to the app folder:
 ```
 New-Item -Path C:\Users\Olivier\DirectDemocracy\www -ItemType SymbolicLink -Value C:\msys64\home\Olivier\directdemocracy\app\httpdocs\app
 New-Item -Path C:\Users\Olivier\DirectDemocracy\config.xml -ItemType SymbolicLink -Value C:\msys64\home\Olivier\directdemocracy\app\cordova\config.xml
+New-Item -Path C:\Users\Olivier\DirectDemocracy\resources/android -ItemType SymbolicLink -Value C:\msys64\home\Olivier\directdemocracy\app\cordova\android
 ```
