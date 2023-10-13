@@ -44,7 +44,7 @@ In a new PowerShell with administrator rights, create soft links from the cordov
 ```
 New-Item -Path C:\Users\Olivier\DirectDemocracy\www -ItemType SymbolicLink -Value C:\msys64\home\Olivier\directdemocracy\app\httpdocs\app
 New-Item -Path C:\Users\Olivier\DirectDemocracy\config.xml -ItemType SymbolicLink -Value C:\msys64\home\Olivier\directdemocracy\app\cordova\config.xml
-New-Item -Path C:\Users\Olivier\DirectDemocracy\resources/android -ItemType SymbolicLink -Value C:\msys64\home\Olivier\directdemocracy\app\cordova\android
+New-Item -Path C:\Users\Olivier\DirectDemocracy\resources\android -ItemType SymbolicLink -Value C:\msys64\home\Olivier\directdemocracy\app\cordova\android
 ```
 
 ## Compile
