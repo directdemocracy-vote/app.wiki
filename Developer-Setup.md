@@ -61,7 +61,11 @@ cordova run android
 Use [Chrome Remote Debugger](https://developer.chrome.com/docs/devtools/remote-debugging/) with the emulator to display the Javascript console messages.
 
 ## Release
-To compile for release, you need to create a [keystore](https://developer.android.com/studio/publish/app-signing) named for example `release.jks` and which contains an alias named `release`. Choose the same password for the keystore and the alias. Then, use the following syntax (note the double quotes which are needed on Windows PowerShell):
+
+### Keys
+
+To compile a release, you need to create a [keystore](https://developer.android.com/studio/publish/app-signing) named for example `app.jks` and which contains an alias named `app`. Choose the same password for the keystore and the alias. Then, use the following syntax (note the double quotes which are needed on Windows PowerShell):
 ```powershell
-cordova build android --release "--" --keystore=..\android_keystore\release.jks --storePassword=******** --password=******** --alias=release --packageType=apk
+cordova build android --release "--" --keystore=cordova\android\app.jks --storePassword=******** --password=******** --alias=app --packageType=apk
 ```
+You should also create a keystore for the upload named for example `upload.jks` and containing a `upload` alias.
