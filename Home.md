@@ -25,7 +25,7 @@ Install the [cordova Android platform](https://cordova.apache.org/docs/en/12.x/g
 Create the initial app from PowerShell:
 ```
 cd C:\User\Olivier
-cordova create DerectDemocracy vote.directdemocracy.app DirectDemocracy
+cordova create DirectDemocracy vote.directdemocracy.app DirectDemocracy
 cd DirectDemocracy
 cordova platform add android
 cordova platform add browser
