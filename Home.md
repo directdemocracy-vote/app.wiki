@@ -17,14 +17,14 @@ Install the [cordova Android platform](https://cordova.apache.org/docs/en/12.x/g
 
 ## Setup the App
 
-- Assuming your Windows username is `Olivier`.
-- Assuming you checked out this GitHub repository in `C:\msys64\home\Olivier\directdemocracy\app\`.
+- Assuming your Windows username is `Olivi`.
+- Assuming you checked out this GitHub repository in `C:\msys64\home\Olivi\directdemocracy\app\`.
 
 ### Create the App
 
 Create the initial app from PowerShell:
 ```
-cd C:\User\Olivier
+cd C:\User\Olivi
 cordova create DirectDemocracy vote.directdemocracy.app DirectDemocracy
 cd DirectDemocracy
 cordova platform add android
@@ -42,9 +42,9 @@ mkdir resources
 
 In a new PowerShell with administrator rights, create soft links from the cordova www folder to the app folder:
 ```
-New-Item -Path C:\Users\Olivier\DirectDemocracy\www -ItemType SymbolicLink -Value C:\msys64\home\Olivier\directdemocracy\app\httpdocs\app
-New-Item -Path C:\Users\Olivier\DirectDemocracy\config.xml -ItemType SymbolicLink -Value C:\msys64\home\Olivier\directdemocracy\app\cordova\config.xml
-New-Item -Path C:\Users\Olivier\DirectDemocracy\resources\android -ItemType SymbolicLink -Value C:\msys64\home\Olivier\directdemocracy\app\cordova\android
+New-Item -Path C:\Users\Olivi\DirectDemocracy\www -ItemType SymbolicLink -Value C:\msys64\home\Olivi\directdemocracy\app\httpdocs\app
+New-Item -Path C:\Users\Olivi\DirectDemocracy\config.xml -ItemType SymbolicLink -Value C:\msys64\home\Olivi\directdemocracy\app\cordova\config.xml
+New-Item -Path C:\Users\Olivi\DirectDemocracy\resources\android -ItemType SymbolicLink -Value C:\msys64\home\Olivi\directdemocracy\app\cordova\android
 ```
 
 ## Compile
