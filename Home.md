@@ -73,5 +73,9 @@ You will have also to upload this key on the play store.
 
 You should use your upload key to sign the app bundle before uploading it to the play store:
 ```powershell
-cordova build android --release "--" --keystore=cordova\android\upload.jks --storePassword=******** --password=******** --alias=upload
+cordova build android --release "--" --keystore=..\keys\android\upload.jks --storePassword=******** --password=******** --alias=upload
+```
+An apk package can also be created using the release key:
+```
+cordova build android --release "--" --keystore=..\keys\android\release.jks --storePassword=******** --password=******** --alias=release --packageType=apk
 ```
