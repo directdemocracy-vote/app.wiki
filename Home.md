@@ -31,6 +31,7 @@ cordova platform add android
 cordova platform add browser
 cordova platform ls
 cordova requirements
+cordova plugin add cordova-plugin-geolocation
 ```
 
 Prepare it to use the GitHub repository:
