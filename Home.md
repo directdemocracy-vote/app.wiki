@@ -32,6 +32,7 @@ cordova platform add browser
 cordova platform ls
 cordova requirements
 cordova plugin add cordova-plugin-geolocation
+cordova plugin add cordova-plugin-camera
 ```
 
 Prepare it to use the GitHub repository:
