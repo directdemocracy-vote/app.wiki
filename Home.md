@@ -79,5 +79,5 @@ cordova build android --release "--" --keystore=..\keys\android\upload.jks --sto
 ```
 An apk package can also be created using the release key:
 ```
-cordova build android --release "--" --keystore=..\keys\android\release.jks --storePassword=******** --password=******** --alias=release --packageType=apk
+cordova build android --release "--" --keystore=..\keys\android\app.jks --storePassword=******** --password=******** --alias=app --packageType=apk
 ```
