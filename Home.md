@@ -8,6 +8,8 @@
 
 Run Android Studio / Tools / SDK Manager / SDK Tools / Shown Package Details and install version 33.0.2
 
+In Android Studio, create a new Android Virtual Device (AVD) with the "Play Store" feature (like the Pixel 7), set the API to 33 and setup the camera to use the local webcam in the Advanced Settings after the AVD is created.
+
 From a PowerShell console install cordova:
 ```
 npm install cordova -g
