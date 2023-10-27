@@ -18,15 +18,15 @@ Install the [cordova Android platform](https://cordova.apache.org/docs/en/12.x/g
 ## Setup the App
 
 - Assuming your Windows username is `Olivi`.
-- Assuming you checked out this GitHub repository in `C:\msys64\home\Olivi\directdemocracy\app\`.
+- Assuming you checked out this GitHub repository in `C:\Users\Olivi\directdemocracy\app\`.
 
 ### Create the App
 
 Create the initial app from PowerShell:
 ```
-cd C:\User\Olivi
-cordova create DirectDemocracy vote.directdemocracy.app DirectDemocracy
-cd DirectDemocracy
+cd C:\User\Olivi\directdemocracy\
+cordova create cordova vote.directdemocracy.app DirectDemocracy
+cd cordova
 cordova platform add android
 cordova platform add browser
 cordova platform ls
