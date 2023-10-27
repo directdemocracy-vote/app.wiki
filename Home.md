@@ -45,9 +45,9 @@ mkdir resources
 
 In a new PowerShell with administrator rights, create soft links from the cordova www folder to the app folder:
 ```
-New-Item -Path C:\Users\Olivi\DirectDemocracy\www -ItemType SymbolicLink -Value C:\msys64\home\Olivi\directdemocracy\app\httpdocs\app
-New-Item -Path C:\Users\Olivi\DirectDemocracy\config.xml -ItemType SymbolicLink -Value C:\msys64\home\Olivi\directdemocracy\app\cordova\config.xml
-New-Item -Path C:\Users\Olivi\DirectDemocracy\resources\android -ItemType SymbolicLink -Value C:\msys64\home\Olivi\directdemocracy\app\cordova\android
+New-Item -Path C:\Users\Olivi\directdemocracy\cordova\www -ItemType SymbolicLink -Value C:\Users\Olivi\directdemocracy\app\httpdocs\app
+New-Item -Path C:\Users\Olivi\directdemocracy\cordova\config.xml -ItemType SymbolicLink -Value C:\Users\Olivi\directdemocracy\app\cordova\config.xml
+New-Item -Path C:\Users\Olivi\directdemocracy\cordova\resources\android -ItemType SymbolicLink -Value C:\Users\Olivi\directdemocracy\app\cordova\android
 ```
 
 ## Compile
