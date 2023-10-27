@@ -48,6 +48,7 @@ In a new PowerShell with administrator rights, create soft links from the cordov
 New-Item -Path C:\Users\Olivi\directdemocracy\cordova\www -ItemType SymbolicLink -Value C:\Users\Olivi\directdemocracy\app\httpdocs\app
 New-Item -Path C:\Users\Olivi\directdemocracy\cordova\config.xml -ItemType SymbolicLink -Value C:\Users\Olivi\directdemocracy\app\cordova\config.xml
 New-Item -Path C:\Users\Olivi\directdemocracy\cordova\resources\android -ItemType SymbolicLink -Value C:\Users\Olivi\directdemocracy\app\cordova\android
+New-Item -Path C:\Users\Olivi\directdemocracy\cordova\platforms\android\app\build-extras.gradle -ItemType SymbolicLink -Value C:\Users\Olivi\directdemocracy\app\cordova\build-extras.gradle
 ```
 
 ## Compile
