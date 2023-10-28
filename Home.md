@@ -35,6 +35,7 @@ cordova platform ls
 cordova requirements
 cordova plugin add cordova-plugin-geolocation
 cordova plugin add cordova-plugin-camera
+cordova plugin add cordova-plugin-device
 cordova plugin add https://github.com/directdemocracy-vote/cordova-plugin-keystore
 ```
 
