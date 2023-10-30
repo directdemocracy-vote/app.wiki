@@ -37,6 +37,17 @@ cordova plugin add cordova-plugin-geolocation
 cordova plugin add cordova-plugin-camera
 cordova plugin add cordova-plugin-device
 cordova plugin add https://github.com/directdemocracy-vote/cordova-plugin-keystore
+cordova plugin add https://github.com/directdemocracy-vote/cordova-plugin-integrity
+```
+
+Note: to develop or debug a plugin, it is more convenient to add it dynamically with:
+```
+git clone https://github.com/JaimeHere/cordova-plugin-qrscanner
+```
+And from an administrator PowerShell:
+```
+cd cordova
+cordova plugin add ../cordova-plugin-qrscanner --link
 ```
 
 Prepare it to use the GitHub repository:
