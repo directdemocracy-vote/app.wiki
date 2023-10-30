@@ -86,3 +86,28 @@ An apk package can also be created using the release key:
 ```
 cordova build android --release "--" --keystore=..\keys\android\app.jks --storePassword=******** --password=******** --alias=app --packageType=apk
 ```
+
+### Git Pull Script
+
+```bat
+@echo off
+
+CALL :Pull app
+CALL :Pull cordova-plugin-keystore
+CALL :Pull cordova-plugin-integrity
+CALL :Pull funding
+CALL :Pull judge
+CALL :Pull letsencrypt
+CALL :Pull notary
+CALL :Pull station
+CALL :Pull www
+EXIT /B %ERRORLEVEL%
+
+:Pull
+cd %~1
+git fetch
+echo|set /p=%~1: 
+git pull
+cd ..
+EXIT /B 0
+```
