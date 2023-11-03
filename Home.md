@@ -36,6 +36,7 @@ cordova requirements
 cordova plugin add cordova-plugin-geolocation
 cordova plugin add cordova-plugin-camera
 cordova plugin add cordova-plugin-device
+cordova plugin add cordova-plugin-network-information
 cordova plugin add cordova-plugin-qrscanner-12
 cordova plugin add https://github.com/directdemocracy-vote/cordova-plugin-keystore
 cordova plugin add https://github.com/directdemocracy-vote/cordova-plugin-integrity
