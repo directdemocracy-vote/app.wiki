@@ -129,8 +129,14 @@ EXIT /B 0
 
 ## Installation on macOS Monterey
 
+### Dependencies
+
 - XCode from the App Store
 - Nodejs from https://nodejs.org
 - Homebrew from https://brew.sh
 - ios-deploy from Terminal: `% brew install ios-deploy`
 - cocoapods from Terminal: `% brew install cocoapods`
+
+### Cordova
+
+- `npm install -g cordova`
