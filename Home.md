@@ -124,3 +124,13 @@ git pull
 cd ..
 EXIT /B 0
 ```
+
+# Building the iOS app on macOS
+
+## Installation on macOS Monterey
+
+- XCode from the App Store
+- Nodejs from https://nodejs.org
+- Homebrew from https://brew.sh
+- ios-deploy from Terminal: `% brew install ios-deploy`
+- cocoapods from Terminal: `% brew install cocoapods`
