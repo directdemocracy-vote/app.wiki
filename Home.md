@@ -135,7 +135,12 @@ EXIT /B 0
 - Nodejs from https://nodejs.org
 - Homebrew from https://brew.sh
 - ios-deploy from Terminal: `% brew install ios-deploy`
-- cocoapods from Terminal: `% brew install cocoapods`
+- From the Terminal, install rbenv: `% brew install rbenv`
+- Add this line in the `~.zhrc` file (create it if needed): `eval "$(rbenv init -)"` and restart the Terminal
+- Install ruby 2.7.4: `% rbenv install 2.7.4` and restart the Terminal
+- Set it to default: `% rbenv global 2.7.4`
+- Verify: `% ruby -v` should give 2.7.4
+- Install cocoapods from Terminal: `% sudo gem install cocoapods`
 
 ### Cordova
 
