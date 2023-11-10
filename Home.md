@@ -145,3 +145,5 @@ EXIT /B 0
 ### Cordova
 
 - `npm install -g cordova`
+- `cordova plugin add @moodlehq/cordova-plugin-qrscanner@3.0.1-moodle.5`
+
