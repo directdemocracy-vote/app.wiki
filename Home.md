@@ -145,5 +145,28 @@ EXIT /B 0
 ### Cordova
 
 - `npm install -g cordova`
-- `cordova plugin add @moodlehq/cordova-plugin-qrscanner@3.0.1-moodle.5`
 
+### Create the App
+
+```
+cordova create cordova vote.directdemocracy.app DirectDemocracy
+cd cordova
+cordova platform add ios
+cordova platform ls
+cordova requirements
+cordova plugin add cordova-plugin-geolocation
+cordova plugin add cordova-plugin-camera
+cordova plugin add cordova-plugin-device
+cordova plugin add cordova-plugin-network-information
+cordova plugin add @moodlehq/cordova-plugin-qrscanner@3.0.1-moodle.5
+cordova plugin add ../cordova-plugin-keystore --link
+cordova plugin add ../cordova-plugin-integrity --link
+rm -rf www config.xml
+mkdir resources
+cd resources
+ln -s ../../app/cordova/ios
+cd ..
+ln -s ../app/httpdocs/app www
+ln -s ../app/cordova/config.xml
+# ln -s ../app/cordova/build.json
+```
