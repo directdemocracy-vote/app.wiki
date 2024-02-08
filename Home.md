@@ -38,6 +38,7 @@ cordova plugin add cordova-plugin-camera
 cordova plugin add cordova-plugin-device
 cordova plugin add cordova-plugin-network-information
 cordova plugin add cordova-plugin-qrscanner-12
+cordova plugin add cordova-plugin-x-socialsharing
 cordova plugin add https://github.com/directdemocracy-vote/cordova-plugin-keystore
 cordova plugin add https://github.com/directdemocracy-vote/cordova-plugin-integrity
 ```
@@ -158,6 +159,7 @@ cordova plugin add cordova-plugin-geolocation
 cordova plugin add cordova-plugin-camera
 cordova plugin add cordova-plugin-device
 cordova plugin add cordova-plugin-network-information
+cordova plugin add cordova-plugin-x-socialsharing
 cordova plugin add @moodlehq/cordova-plugin-qrscanner@3.0.1-moodle.5
 cordova plugin add ../cordova-plugin-keystore --link
 cordova plugin add ../cordova-plugin-integrity --link
