@@ -187,3 +187,5 @@ To upload a release to the app store:
 - Open the Transporter app, select the IPA file resulting from the build process and upload it.
 - Connect to https://appstoreconnect.apple.com
 - Select the DirectDemocracy app.
+- Go the TestFlight section to see the app (it may take some time to process it).
+
