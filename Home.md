@@ -178,6 +178,8 @@ To test on the iPhone emulator:
 cordova run
 ```
 
+Xcode is needed to setup the signature of the app. Otherwise, it is not needed.
+
 To build a release:
 ```
 cordova build ios --device --release --buildConfig=build.json
