@@ -184,5 +184,6 @@ cordova build ios --device --release --buildConfig=build.json
 ```
 
 To upload a release to the app store:
+- Open the Transporter app, select the IPA file resulting from the build process and upload it.
 - Connect to https://appstoreconnect.apple.com
 - Select the DirectDemocracy app.
