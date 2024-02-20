@@ -178,6 +178,10 @@ To test on the iPhone emulator:
 cordova run
 ```
 
+To select a platform in the simulator:
+- add the platform in the Simulator app
+- run `cordova run ios --list` and `cordova run --target="iPhone-8-Plus"`
+
 Xcode is needed to setup the signature of the app. Otherwise, it is not needed.
 
 To build a release:
