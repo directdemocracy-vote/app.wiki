@@ -170,5 +170,19 @@ ln -s ../../app/cordova/ios
 cd ..
 ln -s ../app/httpdocs/app www
 ln -s ../app/cordova/config.xml
-# ln -s ../app/cordova/build.json
+ln -s ../app/cordova/build.json
 ```
+
+To test on the iPhone emulator:
+```
+cordova run
+```
+
+To build a release:
+```
+cordova build ios --release --buildConfig=build.json
+```
+
+To upload a release to the app store:
+- Connect to https://appstoreconnect.apple.com
+- Select the DirectDemocracy app.
