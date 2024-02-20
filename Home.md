@@ -180,7 +180,7 @@ cordova run
 
 To build a release:
 ```
-cordova build ios --release --buildConfig=build.json
+cordova build ios --device --release --buildConfig=build.json
 ```
 
 To upload a release to the app store:
